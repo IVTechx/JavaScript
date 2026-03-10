@@ -12,14 +12,14 @@ const contact = {
 };
 
 console.log(`Hi, my name is ${firstName} ${lastName}. I live in ${contact.city}.`);
-console.log(`I am ${currentYear - birthYear} years old and currently ${isStudent ? "a student" : "not a student"}.\n`)
+console.log(`I am ${currentYear - birthYear} years old and currently ${isStudent ? "a student" : "not a student"}.\n`);
 
 //Comparison - strict, not strict
 let ageString = "25";
 let ageNumber = 25;
 
 console.log(`Not strict comparison is ${ageString == ageNumber} \nStrict comparison is ${ageString === ageNumber}\n`);
-console.log(`Data type of variable ageString is ${typeof ageString} \nData type of variable ageNumber is ${typeof ageNumber}\n`)
+console.log(`Data type of variable ageString is ${typeof ageString} \nData type of variable ageNumber is ${typeof ageNumber}\n`);
 
 //If else statment practice
 let score = 79;
